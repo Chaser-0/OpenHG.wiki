@@ -1,0 +1,4 @@
+Make sure that your desired device type is available! Please check out if it's available in [src/interfaces](https://github.com/CryZo/OpenHG/tree/master/src/interfaces) first. If not follow the ["How to add new device types?" guide](https://github.com/CryZo/OpenHG/wiki/How-to-add-new-device-types%3F-%5BWIP%5D).
+
+1. Create your device in [src/Devices](https://github.com/CryZo/OpenHG/tree/master/src/Devices). **Make sure to implement the device type's interface!** It could be helpful to check out existing devices as well. A good start would be [src/Devices/TasmotaSingleRelais.ts](https://github.com/CryZo/OpenHG/blob/master/src/Devices/TasmotaSingleRelais.ts).
+2. Call your constructor in [src/DeviceController.ts](https://github.com/CryZo/OpenHG/blob/master/src/DeviceController.ts).`GetClass()`. The className` string is the device type in your config file. It should called like your class.

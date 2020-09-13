@@ -3,3 +3,4 @@
 3. [src/RestApi.ts](https://github.com/CryZo/OpenHG/blob/master/src/RestApi.ts):
    - Add your device structure to the switch in `generateDeviceStructure()`.
    - Add your handler to the switch in the `this.app.get('/controll/:dev/:status', ...)` block in `Run()` method.
+4. Add a proxy for your device methods to [src/Room.ts](https://github.com/CryZo/OpenHG/blob/master/src/Room.ts)
